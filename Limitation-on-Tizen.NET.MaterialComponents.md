@@ -7,7 +7,7 @@ O - Supported<br>
 △ - It works, But It it not appropriate for other form factor except mobile<br>
 X - Not Supported, It can be occurs app crash or It won't be shown on the screen<br>
 <br>
-
+last updated 2020.11.5
 |No.|Components|Material Design Guide|Mobile|F-hub|Watch|TV|Remarks|
 |---|---|---|---|---|---|---|---|
 |1|MProgressIndicator|[Linear progress indicators](https://material.io/design/components/progress-indicators.html#linear-progress-indicators)|O|O|O|O||
